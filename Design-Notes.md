@@ -20,5 +20,7 @@
 * Power, JTAG, and Ethernet split as needed
 
 # Open questions
+
 * External RAM for FPGA?
 * Any other key components?
+* What other links between FPGA and MCU?
