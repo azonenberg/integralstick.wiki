@@ -37,9 +37,10 @@
 * SPI flash: DQ[3:0], CS#  = 5 pins, 1.8V, must be in bank 14
 * RMII to MCU: clk, TXD[1:0], TX_EN, RXD[1:0], CRS/DV, RX_ER, MDIO, MDC = 10 pins, 3.3V
 * DCMI to MCU: CLK, HSYNC, VSYNC, D[7:0] = 11 pins, 3.3V
+* HyperRAM: 13 pins * 2 chips = 26, 1.8V
 
 ## I/O banks
-* Bank 14: 50 pins
-* Bank 15: 50 pins
-* Bank 34: 20 pins 
-* Bank 35: 50 pins
+* Bank 14: 46/50 pins used, 1.8V (RGMII, SPI, RAM)
+* Bank 15: 21/50 pins used, 3.3V (DCMI, RMII)
+* Bank 34: 20 pins (expansion to host)
+* Bank 35: 50 pins (expansion to host)
