@@ -29,6 +29,8 @@
 * MCU: 275 mA @ 3.3V
 * Flash: 100 mA @ 1.8V
 * Ethernet: 225 mA @ 1.2V, 25 mA @ 1.8V, 60 mA @ 2.5V (or 75 mA @ 3.3V)
+* RAM: 2*60 = 120 mA @ 1.8V
+* FPGA: 1.1A @ 1.0V, 50 mA @ 1.8V, 125 mA @ 2.5V assuming LVDS I/O
 
 # FPGA pin assignments
 
@@ -42,5 +44,5 @@
 ## I/O banks
 * Bank 14: 46/50 pins used, 1.8V (RGMII, SPI, RAM)
 * Bank 15: 21/50 pins used, 3.3V (DCMI, RMII)
-* Bank 34: 20 pins (expansion to host)
-* Bank 35: 50 pins (expansion to host)
+* Bank 34: 18/20 pins (LVDS expansion to host - clock + 8 data bits each way)
+* Bank 35: 50 pins (single ended expansion to host, host supplies VCCO)
