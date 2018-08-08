@@ -42,6 +42,6 @@
 
 ## I/O banks
 * Bank 14: 41/50 pins used (flash, RGMII, RMII, DCMI), 3.3V
-* Bank 15: xx/50 pins used. Single ended 3.3V I/O expansion
+* Bank 15: 0/50 pins used. Use free pins as single ended 3.3V I/O expansion
 * Bank 34: 18/20 pins (LVDS expansion to host - clock + 8 data bits each way)
-* Bank 35: 26/50 pins (RAM, 1.8V). Can use free pins as single ended 1.8V I/O expansion
+* Bank 35: 26/50 pins (RAM, 1.8V). Use free pins as single ended 1.8V I/O expansion
