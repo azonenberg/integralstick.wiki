@@ -24,3 +24,22 @@
 * External RAM for FPGA?
 * Any other key components?
 * What other links between FPGA and MCU?
+
+# Power budgeting
+* MCU: 275 mA @ 3.3V
+* Flash: 100 mA @ 1.8V
+* Ethernet: 225 mA @ 1.2V, 25 mA @ 1.8V, 60 mA @ 2.5V (or 75 mA @ 3.3V)
+
+# FPGA pin assignments
+
+## Required interfaces
+* Gigabit PHY: 2x (txd[3:0], txclk, txen) = 12, plus rst/mdio is 15 pins. 1.8V
+* SPI flash: DQ[3:0], CS#  = 5 pins, 1.8V, must be in bank 14
+* RMII to MCU: clk, TXD[1:0], TX_EN, RXD[1:0], CRS/DV, RX_ER, MDIO, MDC = 10 pins, 3.3V
+* DCMI to MCU: CLK, HSYNC, VSYNC, D[7:0] = 11 pins, 3.3V
+
+## I/O banks
+* Bank 14: 50 pins
+* Bank 15: 50 pins
+* Bank 34: 20 pins 
+* Bank 35: 50 pins
