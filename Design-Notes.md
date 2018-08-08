@@ -42,6 +42,7 @@
 * HyperRAM: 13 pins * 2 chips = 26, 1.8V
 
 ## I/O banks
+FIXME: Banks 14 and 15 need to be same voltage
 * Bank 14: 46/50 pins used, 1.8V (RGMII, SPI, RAM)
 * Bank 15: 21/50 pins used, 3.3V (DCMI, RMII)
 * Bank 34: 18/20 pins (LVDS expansion to host - clock + 8 data bits each way)
