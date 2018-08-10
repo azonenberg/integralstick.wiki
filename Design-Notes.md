@@ -31,6 +31,13 @@
 * RAM: 2*60 = 120 mA @ 1.8V
 * FPGA: 1.1A @ 1.0V, 50 mA @ 1.8V, 125 mA @ 2.5V assuming LVDS I/O
 
+Total demand / LTC3374 channel count:
+* 3.3V: 440 mA (2 ch)
+* 2.5V: 125 mA (1 ch)
+* 1.8V: 170 mA (1 ch)
+* 1.2V: 125 mA (1 ch)
+* 1.0V: 1100 mA (3 ch)
+
 # FPGA pin assignments
 
 ## Required interfaces
