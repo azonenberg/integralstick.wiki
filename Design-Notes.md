@@ -1,6 +1,5 @@
 # Requirements
 
-* Compatible with OSHPark 4-layer design rules
 * Connection to host board via 2x QTH-060 connectors (240 total signal contacts, minus some for power)
 * MCU: STM32F777NIH6 (2 MB flash, 512 KB RAM, 216 MHz Cortex-M7)
 * FPGA: Artix-7 in FTG256 package (170 total I/O in 4 banks)
